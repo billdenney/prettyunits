@@ -15,7 +15,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/r-lib/prettyunits/blob/master/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/r-lib/prettyunits/blob/main/DESCRIPTION)
 
 Csardi G (2026). *prettyunits: Pretty, Human Readable Formatting of
 Quantities*. R package version 1.2.0.9000,
